@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1255px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+body {
+  color: black;
+}
+
+/* roboto-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/roboto-v51-latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/roboto-v51-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/roboto-v51-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/roboto-v51-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/roboto-v51-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/roboto-v51-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/roboto-v51-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/roboto-v51-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* header  */
+
+.header {
+}
+.container {
+}
+.header-inner {
+  padding-top: 44px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.header-item {
+  \font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+color: black;
+display: flex;
+align-items: center;
+}
+.header-item img {
+  margin-left: 8px;
+}
+
+/* header  */
+
+/* hero  */
+
+.hero {
+}
+.hero-inner {
+  padding-top: 70px;
+  padding-bottom: 20px;
+  display: flex;align-items: center;
+  justify-content: space-between;
+}
+.hero-box {
+  max-width: 715px;
+}
+.hero-title {
+font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 82.5px;
+letter-spacing: 2px;
+color: #000;
+}
+.hero-title span {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 82.5px;
+letter-spacing: 2px;
+color: #FF8A56;
+}
+.hero-text {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 33px;
+letter-spacing: 0%;
+color: #666;
+}
+.hero-inner-box {
+}
+.hero-btn {
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+background-color: #000;
+color: white;
+border: none;
+padding: 20px 40px;
+}
+.hero-img {
+}
+
+/* hero  */
+
+/* logo  */
+
+.logo {
+}
+.logo-container {
+  max-width: 862px ;
+  margin: 0 auto;
+}
+.logo-inner {
+  padding-top: 77px;
+  padding-bottom: 80px;
+}
+.logo-title {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+color: #000;
+margin-bottom: 45px;
+text-align: center;
+}
+.logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* logo  */
+
+/* service  */
+
+.service {
+}
+.container {
+}
+.service-inner {
+
+}
+.service-box {
+  margin-bottom: 115px;
+  align-items: center;
+}
+.name-service {
+  padding-bottom: 16px;
+margin-left: 651px;
+max-width: 129px;
+max-height: 22px;
+font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-align: center;
+text-transform: uppercase;
+color: #FF5E69;
+}
+.sevice-title {
+  max-width: 244px;
+  max-height: 27px;
+  max-width: 768px;
+  max-height: 119px;
+  margin-left: 336px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+text-align: center;
+color: #000;
+}
+.service-items {
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.service-card {
+  margin-left: 160px;
+  gap: 90px;
+}
+.img-one {
+}
+.card-title {
+  margin-top: 39px;
+  max-width: 285px;
+  max-height: 27px;
+  margin-bottom: 25px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 26.4px;
+letter-spacing: 0%;
+color: black;
+}
+.card-text {
+  max-width: 254px;
+  max-height: 84px;
+  margin-bottom: 22px;
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+color: #666;
+}
+.card-ul {
+}
+.card-li {
+  list-style-type: square;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+color: #000;
+}
+
+/* service  */
+
+/* project  */
+
+.project {
+  background-color: #e6e6e6;
+}
+.container {
+}
+.project-inner {
+}
+.projects-box {
+  margin-left: 113px;
+}
+.project-texts {
+  max-width: 544px;
+  max-height: 162px;
+  margin-top: 120px;
+  margin-bottom: 65px;
+}
+.name-project {
+  margin-bottom: 26px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #B16CEA;
+}
+.project-title {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+color: #000;
+}
+.project-texts button {
+
+}
+.project-btn {
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+background-color: #000;
+color: white;
+border: none;
+  position: absolute;
+ right: 10px;
+ 
+}
+.project-items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+.project-cards {
+}
+
+/* ptoject  */
